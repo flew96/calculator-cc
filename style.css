@@ -309,6 +309,10 @@ textarea.exo-val { width: 100%; resize: none; overflow: hidden; border: 0; paddi
 .exo-cap .mono { display: block; margin-top: 4px; color: var(--ink); font-size: 13px; overflow-wrap: anywhere; }
 .exo-foot { margin-top: auto; display: flex; justify-content: flex-end; }
 .foot { color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--line); padding-top: 18px; margin: 0; }
+.foot p { margin: 0; }
+.foot .by { margin-top: 8px; }
+.by a { color: inherit; }
+.by a:hover { color: var(--accent); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 @media (max-width: 760px) {
