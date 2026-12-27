@@ -2,7 +2,7 @@
 
 Калькулятор систем счисления. Работает в браузере, сборка и сервер не нужны.
 
-Сайт: https://flew96.github.io/calculator-cc/ (English: https://flew96.github.io/calculator-cc/#en)
+Сайт: https://calculator-cc.flew96.com/ (English: https://calculator-cc.flew96.com/#en)
 
 ## Что умеет
 
